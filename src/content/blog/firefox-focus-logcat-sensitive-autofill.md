@@ -1,19 +1,7 @@
 ---
-layout: post
 title: "Sensitive Autofill Data Exposed Through Android Logcat in Firefox Focus"
-date: 2026-12-06 12:00:00 +0800
-author: Kent Bayron
-categories:
-  - security-research
-tags:
-  - mobile-security
-  - android
-  - firefox-focus
-  - geckoview
-  - information-disclosure
-  - responsible-disclosure
-description: "A security research writeup on sensitive autofill-related information appearing in GeckoViewAutoFill Logcat output in Firefox Focus for Android, reported to Mozilla as Bug 1844025."
-excerpt: "A look at an information-disclosure issue involving GeckoView logging in Firefox Focus for Android, Mozilla's investigation, and the resulting logging change."
+description: "Security research writeup on sensitive autofill-related information appearing in GeckoViewAutoFill"
+date: "2026-12-06"
 ---
 
 # Sensitive Autofill Data Exposed Through Android Logcat in Firefox Focus
