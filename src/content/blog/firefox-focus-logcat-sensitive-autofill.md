@@ -90,19 +90,6 @@ Writing sensitive information to diagnostic logs can create a confidentiality ri
 
 The practical impact depends on the exact values logged, the device's configuration, and who can obtain the logs. The vendor's own security classification and Bugzilla discussion should be used as the authoritative reference for the final assessment.
 
-## Fix and security recommendations
-
-Mozilla changed GeckoView's default logging level from `Debug` to `Warn`, except for debug builds. Refer to the Bugzilla record for the full engineering discussion and release tracking.
-
-For developers and mobile application security teams, this issue highlights several defensive practices:
-
-1. **Do not log secrets.** Avoid writing passwords, session tokens, authentication codes, personal information, or other sensitive values to logs.
-2. **Use conservative production logging.** Keep verbose diagnostic output disabled in production builds unless there is a well-justified and controlled need.
-3. **Set framework configuration explicitly.** Review third-party SDK and embedded-browser defaults instead of relying on implicit defaults.
-4. **Review console forwarding.** Check whether application or framework console output is forwarded to platform logging facilities.
-5. **Sanitize diagnostic output.** Redact sensitive values before logs are stored, exported, or shared.
-6. **Include logs in security testing.** Review Logcat and other diagnostic channels during mobile application assessments.
-
 ## Disclosure timeline
 
 The public Bugzilla record is the source of truth for the report's detailed history. The high-level sequence was:
@@ -115,13 +102,6 @@ The public Bugzilla record is the source of truth for the report's detailed hist
 
 For exact dates, comments, affected-release tracking, and resolution details, see [Mozilla Bug 1844025](https://bugzilla.mozilla.org/show_bug.cgi?id=1844025).
 
-## Conclusion
-
-Security issues do not always originate in network endpoints, authentication workflows, or user-facing application features. Diagnostic logging can also expose information that should remain confidential.
-
-This Firefox Focus finding demonstrates why production logging deserves attention during mobile application security reviews—especially when applications embed third-party frameworks with their own logging defaults.
-
-Developers should treat logs as potentially sensitive output, configure production behavior explicitly, and ensure that diagnostic messages never contain secrets.
 
 ## References
 
