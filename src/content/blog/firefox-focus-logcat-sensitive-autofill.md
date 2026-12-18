@@ -1,13 +1,13 @@
 ---
 title: "Sensitive Autofill Data Exposed Through Android Logcat in Firefox Focus"
 description: "Security research writeup on sensitive autofill-related information appearing in GeckoViewAutoFill"
-date: "2026-12-06"
+date: "2026-12-10"
 ---
 
 # Sensitive Autofill Data Exposed Through Android Logcat in Firefox Focus
 _A mobile application security finding reported to Mozilla._
 
-> **Disclosure note:** This writeup discusses a publicly available, resolved Mozilla security report. It intentionally omits credential-bearing log lines and other sensitive values. Reproduction should be performed only with test accounts, on devices you own or are authorized to assess.
+> **Disclosure note:** This writeup discusses a publicly available, resolved Mozilla security report. It intentionally omits credential-bearing log lines and other sensitive values. Reproduction should be performed only with test accounts, on devices you own or are authorized to assess. 
 
 ## Overview
 During security testing of Firefox Focus for Android, I observed sensitive information associated with autofill activity appearing in Android's system logging output. The entries were associated with the `GeckoViewAutoFill` component.
